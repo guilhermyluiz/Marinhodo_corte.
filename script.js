@@ -3,7 +3,7 @@
    ========================================================== */
 
 const CONFIG = {
-  whatsapp: "55 81 9242-0529",
+  whatsapp: "+55 81 9246-5685",
   instagram: "marinhodu.corte",
   address: "Rua Frei Casimiro, 425",
   mapsQuery: "Rua Frei Casimiro, 425"
